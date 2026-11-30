@@ -145,6 +145,11 @@ export async function CvView({ locale }: { locale: Locale }) {
                 </a>
               </li>
               <li>
+                <a href={profile.phone.href} className="inline-flex min-h-6 items-center underline-offset-2 hover:underline print:min-h-0">
+                  {profile.phone.label[locale]}
+                </a>
+              </li>
+              <li>
                 <a href={`mailto:${profile.emailSchool}`} className="inline-flex min-h-6 items-center underline-offset-2 hover:underline print:min-h-0">
                   {profile.emailSchool}
                 </a>

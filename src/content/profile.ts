@@ -7,6 +7,8 @@ export const profile = {
   role: t("Développeur · Epitech, 3e année", "Developer · Epitech, 3rd year"),
   email: "quentinpayetaranne@gmail.com",
   emailSchool: "quentin-stephane.taranne-payet@epitech.eu",
+  /** Mobile à La Réunion : affichage national en français, international en anglais. */
+  phone: { href: "tel:+262692100596", label: t("0692 10 05 96", "+262 692 10 05 96") },
   /** Portrait recadré et sans métadonnées (original dans /uploads, non publié). */
   photo: { src: "/media/portrait.jpg", width: 600, height: 600, alt: t("Portrait de Quentin Taranne Payet", "Portrait of Quentin Taranne Payet") },
   links: {

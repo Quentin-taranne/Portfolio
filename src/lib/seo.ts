@@ -56,6 +56,7 @@ export function personJsonLd(locale: Locale) {
         name: profile.name,
         url: siteUrl,
         email: `mailto:${profile.email}`,
+        telephone: "+262692100596",
         jobTitle: locale === "fr" ? "Développeur" : "Developer",
         affiliation: { "@type": "CollegeOrUniversity", name: "Epitech" },
         sameAs: [profile.links.github, profile.links.linkedin],

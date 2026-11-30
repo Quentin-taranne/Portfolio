@@ -32,11 +32,17 @@ export function Contact({ locale }: { locale: Locale }) {
             <Link href={routes.cv(locale)}>{ui.cv[locale]}</Link>
           </Button>
         </div>
-        <ul className="mt-12 grid gap-x-10 gap-y-5 border-t-2 border-signal-ink pt-6 sm:grid-cols-2 lg:grid-cols-5">
+        <ul className="mt-12 grid gap-x-10 gap-y-5 border-t-2 border-signal-ink pt-6 sm:grid-cols-2 lg:grid-cols-6">
           <li className="lg:col-span-2">
             <span className="data block">Epitech</span>
             <a href={`mailto:${profile.emailSchool}`} className={`${link} [overflow-wrap:anywhere]`}>
               {profile.emailSchool}
+            </a>
+          </li>
+          <li>
+            <span className="data block">{locale === "fr" ? "Téléphone" : "Phone"}</span>
+            <a href={profile.phone.href} className={`${link} whitespace-nowrap`}>
+              {profile.phone.label[locale]}
             </a>
           </li>
           <li>
